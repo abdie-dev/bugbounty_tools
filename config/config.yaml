@@ -1,0 +1,66 @@
+# ============================================================
+# Bug Bounty Pipeline v4.0 - Configuration
+# ============================================================
+
+pipeline:
+  rate_limit: 50        # ms delay between requests
+  threads: 20           # parallel threads
+  timeout: 30           # seconds per request
+  max_urls: 10000       # max URLs to process per target
+
+httpx:
+  threads: 100
+  timeout: 10
+  retries: 2
+
+nuclei:
+  severity: "medium,high,critical"
+  rate_limit: 150
+  timeout: 30
+  templates:
+    - cves
+    - exposures
+    - misconfiguration
+    - vulnerabilities
+
+dalfox:
+  timeout: 30
+  worker: 10
+
+sqlmap:
+  level: 1
+  risk: 1
+  timeout: 30
+  batch: true
+
+katana:
+  depth: 3
+  js_crawl: true
+  timeout: 30
+  parallelism: 10
+
+gospider:
+  threads: 5
+  depth: 3
+  timeout: 30
+
+gau:
+  threads: 5
+  timeout: 30
+
+output:
+  base_dir: "./bounty_OUTPUT"
+  dirs:
+    - targets
+    - subdomains
+    - urls
+    - parameters
+    - js
+    - vulnerabilities/xss
+    - vulnerabilities/sqli
+    - vulnerabilities/cve
+    - vulnerabilities/open_redirect
+    - vulnerabilities/misconfig
+    - reports
+    - logs
+    - screenshots

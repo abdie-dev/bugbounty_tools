@@ -1,0 +1,430 @@
+[0;32m[+][0m Detected OS: debian
+
+[0;34m[*][0m === Checking Go Installation ===
+[0;32m[+][0m Go already installed: go1.24.4
+
+[0;34m[*][0m === Configuring PATH ===
+[0;32m[+][0m Added GOPATH/bin to /home/biwwdev/.bashrc
+[0;32m[+][0m Added GOPATH/bin to /home/biwwdev/.zshrc
+
+[0;34m[*][0m === Installing APT Dependencies ===
+[0;32m[+][0m curl already installed
+[0;32m[+][0m wget already installed
+[0;32m[+][0m git already installed
+[0;32m[+][0m jq already installed
+[0;32m[+][0m python3 already installed
+[0;32m[+][0m python3-pip already installed
+[0;32m[+][0m Installing libpcap-dev...
+[0;32m[+][0m nmap already installed
+[0;32m[+][0m Installing chromium-browser...
+E: Package 'chromium-browser' has no installation candidate
+[1;33m[!][0m Could not install chromium-browser - trying alternative
+[0;32m[+][0m Installing parallel...
+[0;32m[+][0m build-essential already installed
+
+[0;34m[*][0m === Installing Go-based Security Tools ===
+[0;32m[+][0m Installing assetfinder...
+go: downloading github.com/tomnomnom/assetfinder v0.1.1
+[0;32m[+][0m assetfinder installed successfully
+[0;32m[+][0m Installing subfinder...
+go: downloading github.com/projectdiscovery/subfinder/v2 v2.13.0
+go: downloading github.com/projectdiscovery/subfinder v2.8.0+incompatible
+go: downloading github.com/hako/durafmt v0.0.0-20210316092057-3a2c319c1acd
+go: downloading github.com/corpix/uarand v0.2.0
+go: downloading github.com/tomnomnom/linkheader v0.0.0-20180905144013-02ca5825eb80
+[0;32m[+][0m subfinder installed successfully
+[0;32m[+][0m httpx already installed: /usr/bin/httpx
+[0;32m[+][0m Installing gau...
+go: downloading github.com/lc/gau v1.2.0
+go: downloading github.com/lc/gau/v2 v2.2.4
+go: downloading github.com/deckarep/golang-set/v2 v2.3.0
+go: downloading github.com/lynxsecurity/pflag v1.1.3
+go: downloading github.com/lynxsecurity/viper v1.10.0
+go: downloading github.com/bobesa/go-domain-util v0.0.0-20190911083921-4033b5f7dd89
+go: downloading github.com/sirupsen/logrus v1.8.1
+go: downloading github.com/valyala/fasthttp v1.31.0
+go: downloading github.com/modern-go/concurrent v0.0.0-20180228061459-e0a39a4cb421
+go: downloading github.com/fsnotify/fsnotify v1.5.1
+go: downloading github.com/magiconair/properties v1.8.5
+go: downloading github.com/spf13/afero v1.6.0
+go: downloading github.com/mitchellh/mapstructure v1.4.2
+go: downloading github.com/spf13/cast v1.4.1
+go: downloading github.com/spf13/jwalterweatherman v1.1.0
+go: downloading github.com/subosito/gotenv v1.2.0
+go: downloading gopkg.in/ini.v1 v1.64.0
+go: downloading github.com/hashicorp/hcl v1.0.0
+go: downloading github.com/pelletier/go-toml v1.9.4
+go: downloading golang.org/x/sys v0.13.0
+go: downloading golang.org/x/net v0.17.0
+go: downloading github.com/andybalholm/brotli v1.0.2
+go: downloading github.com/klauspost/compress v1.13.4
+go: downloading golang.org/x/text v0.13.0
+[0;32m[+][0m gau installed successfully
+[0;32m[+][0m waybackurls already installed: /home/biwwdev/go/bin/waybackurls
+[0;32m[+][0m Installing katana...
+go: downloading github.com/projectdiscovery/katana v1.5.0
+go: github.com/projectdiscovery/katana@v1.5.0 requires go >= 1.25.7; switching to go1.25.8
+go: downloading github.com/projectdiscovery/utils v0.8.0
+go: downloading github.com/projectdiscovery/gologger v1.1.67
+go: downloading github.com/projectdiscovery/fastdialer v0.5.2
+go: downloading github.com/projectdiscovery/wappalyzergo v0.2.62
+go: downloading github.com/mitchellh/mapstructure v1.5.0
+go: downloading github.com/projectdiscovery/dsl v0.8.5
+go: downloading github.com/stoewer/go-strcase v1.3.0
+go: downloading github.com/projectdiscovery/networkpolicy v0.1.33
+go: downloading golang.org/x/exp v0.0.0-20250620022241-b7579e27df2b
+go: downloading github.com/projectdiscovery/hmap v0.0.99
+go: downloading github.com/projectdiscovery/retryabledns v1.0.112
+go: downloading github.com/lmittmann/tint v1.0.6
+go: downloading github.com/projectdiscovery/retryablehttp-go v1.3.2
+go: downloading github.com/BishopFox/jsluice v0.0.0-20240110145140-0ddfab153e06
+go: downloading github.com/lukasbob/srcset v0.0.0-20190730101422-86b742e617f3
+go: downloading github.com/google/pprof v0.0.0-20250423184734-337e5dd93bb4
+go: downloading github.com/adrianbrad/queue v1.3.0
+go: downloading github.com/dominikbraun/graph v0.23.0
+go: downloading github.com/Knetic/govaluate v3.0.0+incompatible
+go: downloading github.com/kataras/jwt v0.1.8
+go: downloading github.com/smacker/go-tree-sitter v0.0.0-20230720070738-0d0a9f78d8f8
+[0;32m[+][0m katana installed successfully
+[0;32m[+][0m nuclei already installed: /home/biwwdev/go/bin/nuclei
+[0;32m[+][0m Installing dalfox...
+go: downloading github.com/hahwul/dalfox/v2 v2.12.0
+go: downloading github.com/hahwul/dalfox v1.2.1
+go: downloading github.com/briandowns/spinner v1.23.2
+go: downloading github.com/hahwul/volt v1.0.7
+go: downloading github.com/spf13/cobra v1.9.1
+go: downloading github.com/spf13/pflag v1.0.6
+go: downloading github.com/PuerkitoBio/goquery v1.10.3
+go: downloading github.com/chromedp/cdproto v0.0.0-20250403032234-65de8f5d025b
+go: downloading github.com/chromedp/chromedp v0.13.7
+go: downloading github.com/tidwall/sjson v1.2.5
+go: downloading github.com/mark3labs/mcp-go v0.32.0
+go: downloading github.com/swaggo/echo-swagger v1.4.1
+go: downloading github.com/tylerb/graceful v1.2.15
+go: downloading golang.org/x/term v0.32.0
+go: downloading golang.org/x/sys v0.33.0
+go: downloading github.com/antonfisher/nested-logrus-formatter v1.3.1
+go: downloading github.com/swaggo/swag v1.16.4
+go: downloading golang.org/x/crypto v0.38.0
+go: downloading golang.org/x/net v0.40.0
+go: downloading golang.org/x/time v0.11.0
+go: downloading github.com/tidwall/gjson v1.14.2
+go: downloading github.com/go-json-experiment/json v0.0.0-20250211171154-1ae217ad3535
+go: downloading github.com/spf13/cast v1.7.1
+go: downloading github.com/yosida95/uritemplate/v3 v3.0.2
+go: downloading github.com/chromedp/sysutil v1.1.0
+go: downloading github.com/ghodss/yaml v1.0.0
+go: downloading github.com/swaggo/files/v2 v2.0.0
+go: downloading golang.org/x/text v0.25.0
+go: downloading github.com/KyleBanks/depth v1.2.1
+go: downloading github.com/go-openapi/spec v0.20.4
+go: downloading golang.org/x/tools v0.21.1-0.20240508182429-e35e4ccd0d2d
+go: downloading github.com/go-openapi/jsonreference v0.19.6
+go: downloading github.com/go-openapi/jsonpointer v0.19.5
+go: downloading github.com/go-openapi/swag v0.19.15
+go: downloading github.com/PuerkitoBio/purell v1.1.1
+go: downloading github.com/PuerkitoBio/urlesc v0.0.0-20170810143723-de5bf2ad4578
+go: downloading github.com/mailru/easyjson v0.9.0
+[0;32m[+][0m dalfox installed successfully
+[0;32m[+][0m Installing gospider...
+go: downloading github.com/jaeles-project/gospider v1.1.6
+go: downloading github.com/spf13/cobra v1.1.3
+go: downloading github.com/json-iterator/go v1.1.11
+go: downloading github.com/gocolly/colly/v2 v2.1.0
+go: downloading github.com/oxffaa/gopher-parse-sitemap v0.0.0-20191021113419-005d2eb1def4
+go: downloading github.com/x-cray/logrus-prefixed-formatter v0.5.2
+go: downloading golang.org/x/net v0.0.0-20210614182718-04defd469f4e
+go: downloading golang.org/x/sys v0.0.0-20210423082822-04245dca01da
+go: downloading golang.org/x/crypto v0.0.0-20200622213623-75b288015ac9
+go: downloading github.com/mgutz/ansi v0.0.0-20200706080929-d51e80ef957d
+go: downloading github.com/mattn/go-colorable v0.0.9
+go: downloading github.com/gocolly/colly v1.2.0
+go: downloading github.com/spf13/pflag v1.0.5
+go: downloading github.com/modern-go/reflect2 v1.0.1
+go: downloading github.com/mattn/go-isatty v0.0.3
+go: downloading github.com/kennygrant/sanitize v1.2.4
+go: downloading github.com/saintfish/chardet v0.0.0-20120816061221-3af4cd4741ca
+go: downloading golang.org/x/text v0.3.6
+go: downloading github.com/gobwas/glob v0.2.3
+go: downloading github.com/PuerkitoBio/goquery v1.5.1
+go: downloading github.com/temoto/robotstxt v1.1.1
+go: downloading google.golang.org/appengine v1.6.6
+go: downloading github.com/antchfx/xmlquery v1.2.4
+go: downloading github.com/antchfx/htmlquery v1.2.3
+go: downloading github.com/golang/groupcache v0.0.0-20200121045136-8c9f03a8e57e
+go: downloading github.com/antchfx/xpath v1.1.8
+go: downloading github.com/andybalholm/cascadia v1.2.0
+go: downloading github.com/golang/protobuf v1.5.2
+go: downloading google.golang.org/protobuf v1.26.0
+[0;32m[+][0m gospider installed successfully
+[0;32m[+][0m Installing naabu...
+go: downloading github.com/projectdiscovery/naabu v1.1.4
+go: downloading github.com/projectdiscovery/naabu/v2 v2.5.0
+go: downloading github.com/Ullaakut/nmap/v3 v3.0.6
+go: downloading golang.org/x/net v0.48.0
+go: downloading golang.org/x/sys v0.39.0
+go: downloading github.com/gopacket/gopacket v1.2.0
+go: downloading github.com/projectdiscovery/ipranger v0.0.53
+go: downloading golang.org/x/term v0.38.0
+go: downloading golang.org/x/crypto v0.46.0
+go: downloading golang.org/x/text v0.32.0
+[0;32m[+][0m naabu installed successfully
+[0;32m[+][0m Installing gowitness...
+go: downloading github.com/sensepost/gowitness v0.0.0-20260120095126-67cc24980c1b
+go: github.com/sensepost/gowitness@v0.0.0-20260120095126-67cc24980c1b requires go >= 1.25; switching to go1.25.8
+go: downloading github.com/spf13/cobra v1.10.2
+go: downloading github.com/glebarez/sqlite v1.11.0
+go: downloading gorm.io/gorm v1.31.1
+go: downloading gorm.io/driver/mysql v1.6.0
+go: downloading gorm.io/driver/postgres v1.6.0
+go: downloading github.com/charmbracelet/x/term v0.2.2
+go: downloading github.com/charmbracelet/log v0.4.2
+go: downloading github.com/lair-framework/go-nmap v0.0.0-20191202052157-3507e0b03523
+go: downloading github.com/projectdiscovery/wappalyzergo v0.2.64
+go: downloading github.com/chromedp/cdproto v0.0.0-20250803210736-d308e07a266d
+go: downloading github.com/chromedp/chromedp v0.14.2
+go: downloading github.com/go-chi/chi/v5 v5.2.4
+go: downloading github.com/go-chi/cors v1.2.2
+go: downloading github.com/swaggo/http-swagger v1.3.4
+go: downloading github.com/charmbracelet/x/ansi v0.11.4
+go: downloading github.com/charmbracelet/x/cellbuf v0.0.14
+go: downloading github.com/go-logfmt/logfmt v0.6.1
+go: downloading github.com/jackc/pgx/v5 v5.8.0
+go: downloading github.com/jinzhu/now v1.1.5
+go: downloading github.com/ysmood/got v0.42.3
+go: downloading github.com/glebarez/go-sqlite v1.22.0
+go: downloading modernc.org/sqlite v1.44.2
+go: downloading github.com/spf13/pflag v1.0.10
+go: downloading github.com/swaggo/swag v1.16.6
+go: downloading github.com/yuin/goldmark v1.7.16
+go: downloading github.com/go-json-experiment/json v0.0.0-20251027170946-4849db3c2f7e
+go: downloading filippo.io/edwards25519 v1.1.0
+go: downloading github.com/swaggo/files v1.0.1
+go: downloading github.com/charmbracelet/colorprofile v0.4.1
+go: downloading github.com/mattn/go-runewidth v0.0.19
+go: downloading github.com/alecthomas/chroma/v2 v2.23.0
+go: downloading github.com/charmbracelet/x/exp/slice v0.0.0-20260119114936-fd556377ea59
+go: downloading github.com/go-openapi/spec v0.22.3
+go: downloading golang.org/x/tools v0.41.0
+go: downloading github.com/jackc/pgpassfile v1.0.0
+go: downloading github.com/jackc/pgservicefile v0.0.0-20240606120523-5a60cdf6a761
+go: downloading github.com/clipperhouse/displaywidth v0.7.0
+go: downloading github.com/clipperhouse/uax29/v2 v2.3.1
+go: downloading modernc.org/libc v1.67.6
+go: downloading github.com/go-openapi/jsonpointer v0.22.4
+go: downloading github.com/go-openapi/jsonreference v0.21.4
+go: downloading github.com/go-openapi/swag/jsonname v0.25.4
+go: downloading github.com/go-openapi/swag/jsonutils v0.25.4
+go: downloading github.com/go-openapi/swag/loading v0.25.4
+go: downloading github.com/go-openapi/swag/stringutils v0.25.4
+go: downloading github.com/jackc/puddle/v2 v2.2.2
+go: downloading golang.org/x/mod v0.32.0
+go: downloading github.com/go-openapi/swag/typeutils v0.25.4
+go: downloading github.com/go-openapi/swag/yamlutils v0.25.4
+go: downloading github.com/go-openapi/swag/conv v0.25.4
+go: downloading github.com/clipperhouse/stringish v0.1.1
+go: downloading go.yaml.in/yaml/v3 v3.0.4
+go: downloading modernc.org/mathutil v1.7.1
+go: downloading golang.org/x/exp v0.0.0-20260112195511-716be5621a96
+go: downloading modernc.org/memory v1.11.0
+go: downloading github.com/remyoudompheng/bigfft v0.0.0-20230129092748-24d4a6f8daec
+[0;32m[+][0m gowitness installed successfully
+
+[0;34m[*][0m === Installing Optional Tools ===
+[0;32m[+][0m Installing amass...
+go: downloading github.com/owasp-amass/amass/v4 v4.2.0
+go: downloading github.com/caffix/netmap v0.2.5
+go: downloading github.com/caffix/service v0.3.0
+go: downloading github.com/owasp-amass/config v0.1.4
+go: downloading github.com/owasp-amass/resolve v0.6.21
+go: downloading github.com/caffix/queue v0.1.4
+go: downloading github.com/caffix/pipeline v0.2.2
+go: downloading github.com/caffix/stringset v0.1.1
+go: downloading github.com/tylertreat/BoomFilters v0.0.0-20210315201527-1a82519a3e43
+go: downloading golang.org/x/net v0.15.0
+go: downloading github.com/owasp-amass/asset-db v0.3.3
+go: downloading github.com/cjoudrey/gluaurl v0.0.0-20161028222611-31cbb9bef199
+go: downloading github.com/owasp-amass/open-asset-model v0.2.0
+go: downloading github.com/miekg/dns v1.1.55
+go: downloading github.com/yuin/gopher-lua v1.1.0
+go: downloading layeh.com/gopher-json v0.0.0-20201124131017-552bb3c4c3bf
+go: downloading github.com/PuerkitoBio/goquery v1.8.1
+go: downloading github.com/geziyor/geziyor v0.0.0-20230315135110-a242b58aaa65
+go: downloading go.uber.org/ratelimit v0.3.0
+go: downloading github.com/glebarez/sqlite v1.9.0
+go: downloading github.com/rubenv/sql-migrate v1.5.2
+go: downloading gorm.io/driver/postgres v1.5.2
+go: downloading gorm.io/gorm v1.25.4
+go: downloading github.com/dgraph-io/badger v1.6.2
+go: downloading golang.org/x/sys v0.12.0
+go: downloading gorm.io/datatypes v1.2.0
+go: downloading github.com/andybalholm/cascadia v1.3.2
+go: downloading github.com/glebarez/go-sqlite v1.21.2
+go: downloading modernc.org/sqlite v1.25.0
+go: downloading github.com/go-gorp/gorp/v3 v3.1.0
+go: downloading github.com/benbjohnson/clock v1.3.5
+go: downloading github.com/chromedp/chromedp v0.9.2
+go: downloading golang.org/x/time v0.3.0
+go: downloading github.com/chromedp/cdproto v0.0.0-20230909221021-38a8736298fe
+go: downloading github.com/jackc/pgx/v5 v5.4.3
+go: downloading github.com/go-kit/kit v0.13.0
+go: downloading github.com/prometheus/client_golang v1.16.0
+go: downloading github.com/temoto/robotstxt v1.1.2
+go: downloading github.com/dgraph-io/ristretto v0.1.1
+go: downloading github.com/golang/protobuf v1.5.3
+go: downloading gorm.io/driver/mysql v1.5.1
+go: downloading github.com/jackc/pgservicefile v0.0.0-20221227161230-091c0ba34f0a
+go: downloading golang.org/x/crypto v0.13.0
+go: downloading modernc.org/libc v1.24.1
+go: downloading github.com/beorn7/perks v1.0.1
+go: downloading github.com/cespare/xxhash/v2 v2.2.0
+go: downloading github.com/prometheus/client_model v0.4.0
+go: downloading github.com/prometheus/common v0.44.0
+go: downloading github.com/prometheus/procfs v0.11.1
+go: downloading google.golang.org/protobuf v1.31.0
+go: downloading github.com/AndreasBriese/bbloom v0.0.0-20190825152654-46b345b51c96
+go: downloading github.com/gobwas/ws v1.3.0
+go: downloading github.com/matttproud/golang_protobuf_extensions v1.0.4
+go: downloading github.com/chromedp/sysutil v1.0.0
+go: downloading github.com/golang/glog v1.1.2
+go: downloading github.com/go-sql-driver/mysql v1.7.1
+go: downloading github.com/VividCortex/gohistogram v1.0.0
+go: downloading modernc.org/memory v1.7.1
+go: downloading modernc.org/mathutil v1.6.0
+[0;32m[+][0m amass installed successfully
+[0;32m[+][0m chaos already installed: /home/biwwdev/go/bin/chaos
+[0;32m[+][0m ffuf already installed: /usr/bin/ffuf
+
+[0;34m[*][0m === Installing Python-based Tools ===
+error: externally-managed-environment
+
+× This environment is externally managed
+╰─> To install Python packages system-wide, try apt install
+    python3-xyz, where xyz is the package you are trying to
+    install.
+    
+    If you wish to install a non-Debian-packaged Python package,
+    create a virtual environment using python3 -m venv path/to/venv.
+    Then use path/to/venv/bin/python and path/to/venv/bin/pip. Make
+    sure you have python3-full installed.
+    
+    If you wish to install a non-Debian packaged Python application,
+    it may be easiest to use pipx install xyz, which will manage a
+    virtual environment for you. Make sure you have pipx installed.
+    
+    See /usr/share/doc/python3.13/README.venv for more information.
+
+note: If you believe this is a mistake, please contact your Python installation or OS distribution provider. You can override this, at the risk of breaking your Python installation or OS, by passing --break-system-packages.
+hint: See PEP 668 for the detailed specification.
+[0;32m[+][0m Installing Python package: sqlmap
+error: externally-managed-environment
+
+× This environment is externally managed
+╰─> To install Python packages system-wide, try apt install
+    python3-xyz, where xyz is the package you are trying to
+    install.
+    
+    If you wish to install a non-Debian-packaged Python package,
+    create a virtual environment using python3 -m venv path/to/venv.
+    Then use path/to/venv/bin/python and path/to/venv/bin/pip. Make
+    sure you have python3-full installed.
+    
+    If you wish to install a non-Debian packaged Python application,
+    it may be easiest to use pipx install xyz, which will manage a
+    virtual environment for you. Make sure you have pipx installed.
+    
+    See /usr/share/doc/python3.13/README.venv for more information.
+
+note: If you believe this is a mistake, please contact your Python installation or OS distribution provider. You can override this, at the risk of breaking your Python installation or OS, by passing --break-system-packages.
+hint: See PEP 668 for the detailed specification.
+[1;33m[!][0m pip install sqlmap failed, trying with --break-system-packages
+  DEPRECATION: Building 'sqlmap' using the legacy setup.py bdist_wheel mechanism, which will be removed in a future version. pip 25.3 will enforce this behaviour change. A possible replacement is to use the standardized build interface by setting the `--use-pep517` option, (possibly combined with `--no-build-isolation`), or adding a `pyproject.toml` file to the source tree of 'sqlmap'. Discussion can be found at https://github.com/pypa/pip/issues/6334
+[0;32m[+][0m Installing Python package: pyyaml
+error: externally-managed-environment
+
+× This environment is externally managed
+╰─> To install Python packages system-wide, try apt install
+    python3-xyz, where xyz is the package you are trying to
+    install.
+    
+    If you wish to install a non-Debian-packaged Python package,
+    create a virtual environment using python3 -m venv path/to/venv.
+    Then use path/to/venv/bin/python and path/to/venv/bin/pip. Make
+    sure you have python3-full installed.
+    
+    If you wish to install a non-Debian packaged Python application,
+    it may be easiest to use pipx install xyz, which will manage a
+    virtual environment for you. Make sure you have pipx installed.
+    
+    See /usr/share/doc/python3.13/README.venv for more information.
+
+note: If you believe this is a mistake, please contact your Python installation or OS distribution provider. You can override this, at the risk of breaking your Python installation or OS, by passing --break-system-packages.
+hint: See PEP 668 for the detailed specification.
+[1;33m[!][0m pip install pyyaml failed, trying with --break-system-packages
+[0;32m[+][0m Installing Python package: requests
+error: externally-managed-environment
+
+× This environment is externally managed
+╰─> To install Python packages system-wide, try apt install
+    python3-xyz, where xyz is the package you are trying to
+    install.
+    
+    If you wish to install a non-Debian-packaged Python package,
+    create a virtual environment using python3 -m venv path/to/venv.
+    Then use path/to/venv/bin/python and path/to/venv/bin/pip. Make
+    sure you have python3-full installed.
+    
+    If you wish to install a non-Debian packaged Python application,
+    it may be easiest to use pipx install xyz, which will manage a
+    virtual environment for you. Make sure you have pipx installed.
+    
+    See /usr/share/doc/python3.13/README.venv for more information.
+
+note: If you believe this is a mistake, please contact your Python installation or OS distribution provider. You can override this, at the risk of breaking your Python installation or OS, by passing --break-system-packages.
+hint: See PEP 668 for the detailed specification.
+[1;33m[!][0m pip install requests failed, trying with --break-system-packages
+[0;32m[+][0m Installing Python package: jinja2
+error: externally-managed-environment
+
+× This environment is externally managed
+╰─> To install Python packages system-wide, try apt install
+    python3-xyz, where xyz is the package you are trying to
+    install.
+    
+    If you wish to install a non-Debian-packaged Python package,
+    create a virtual environment using python3 -m venv path/to/venv.
+    Then use path/to/venv/bin/python and path/to/venv/bin/pip. Make
+    sure you have python3-full installed.
+    
+    If you wish to install a non-Debian packaged Python application,
+    it may be easiest to use pipx install xyz, which will manage a
+    virtual environment for you. Make sure you have pipx installed.
+    
+    See /usr/share/doc/python3.13/README.venv for more information.
+
+note: If you believe this is a mistake, please contact your Python installation or OS distribution provider. You can override this, at the risk of breaking your Python installation or OS, by passing --break-system-packages.
+hint: See PEP 668 for the detailed specification.
+[1;33m[!][0m pip install jinja2 failed, trying with --break-system-packages
+[0;32m[+][0m Installing Python package: colorama
+error: externally-managed-environment
+
+× This environment is externally managed
+╰─> To install Python packages system-wide, try apt install
+    python3-xyz, where xyz is the package you are trying to
+    install.
+    
+    If you wish to install a non-Debian-packaged Python package,
+    create a virtual environment using python3 -m venv path/to/venv.
+    Then use path/to/venv/bin/python and path/to/venv/bin/pip. Make
+    sure you have python3-full installed.
+    
+    If you wish to install a non-Debian packaged Python application,
+    it may be easiest to use pipx install xyz, which will manage a
+    virtual environment for you. Make sure you have pipx installed.
+    
+    See /usr/share/doc/python3.13/README.venv for more information.
+
+note: If you believe this is a mistake, please contact your Python installation or OS distribution provider. You can override this, at the risk of breaking your Python installation or OS, by passing --break-system-packages.
+hint: See PEP 668 for the detailed specification.
+[1;33m[!][0m pip install colorama failed, trying with --break-system-packages
+[0;32m[+][0m Installing paramspider...
